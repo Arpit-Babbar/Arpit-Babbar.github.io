@@ -96,24 +96,31 @@
     </wide-tabular>
   </with>
 
+  <\cv-section>
+    <very-large|Professional experience>
+  </cv-section>
+
+  <timeline|2026-Present>Fluid Dynamics Development & Simulation Engineer,
+  <hlink|IABG|https://www.iabg.de>, Munich.
+
+  <timeline|2025-2026><hlink|<with|font-series|bold|<abbr|Humboldt
+  Postdoctoral researcher>>|https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1241567/dr-arpit-babbar>,
+  <hlink|Numerical Mathematics|https://www.nummath.math.uni-mainz.de>,
+  <hlink|Johannes Gutenberg University|https://www.uni-mainz.de/en/>,
+  Mainz.<next-line>Supervisor: <hlink|<abbr|Prof.> Hendrik
+  Ranocha|https://ranocha.de>
+
+  <timeline|2024-2025><with|font-series|bold|<abbr|Postdoctoral researcher>>,
+  <hlink|Numerical Mathematics|https://www.nummath.math.uni-mainz.de>,
+  <hlink|Johannes Gutenberg University|https://www.uni-mainz.de/en/>,
+  Mainz.<next-line>Supervisor: <hlink|<abbr|Prof.> Hendrik
+  Ranocha|https://ranocha.de>, funded by <hlink|Mainz Institute of Multiscale
+  Modeling (M3ODEL)|https://model.uni-mainz.de>
+
   <\vgroup>
     <\cv-section>
       <very-large|Education>
     </cv-section>
-
-    <timeline|2025-Present><hlink|<with|font-series|bold|<abbr|Humboldt
-    Postdoctoral researcher>>|https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1241567/dr-arpit-babbar>,
-    <hlink|Numerical Mathematics|https://www.nummath.math.uni-mainz.de>,
-    <hlink|Johannes Gutenberg University|https://www.uni-mainz.de/en/>,
-    Mainz.<next-line>Supervisor: <hlink|<abbr|Prof.> Hendrik
-    Ranocha|https://ranocha.de>
-
-    <timeline|2024-2025><with|font-series|bold|<abbr|Postdoctoral
-    researcher>>, <hlink|Numerical Mathematics|https://www.nummath.math.uni-mainz.de>,
-    <hlink|Johannes Gutenberg University|https://www.uni-mainz.de/en/>,
-    Mainz.<next-line>Supervisor: <hlink|<abbr|Prof.> Hendrik
-    Ranocha|https://ranocha.de>, funded by <hlink|Mainz Institute of
-    Multiscale Modeling (M3ODEL)|https://model.uni-mainz.de>
 
     <timeline|2020-2024><with|font-series|bold|<abbr|Ph.D.> (Mathematics)>,
     <hlink|Tata Institute of Fundamental Research - Centre for Applicable
@@ -136,43 +143,55 @@
     9.6/10
   </vgroup>
 
-  <\vgroup>
-    <\cv-section>
-      Publications
-    </cv-section>
+  <\cv-section>
+    Publications
+  </cv-section>
 
-    <timeline|2022><with|font-shape|italic|Lax-wendroff flux reconstruction
-    method for hyperbolic conservation laws>, Arpit Babbar, Sudarshan Kumar
-    Kenettinkara, and Praveen Chandrashekar, \ Journal of Computational
-    Physics (JCP) 467 (2022) <hlink|https://doi.org/10.1016/j.jcp.2022.111423|https://doi.org/10.1016/j.jcp.2022.111423><new-line><timeline|2023><with|font-shape|italic|Admissibility
-    preserving subcell limiter for Lax-Wendroff flux reconstruction>, Arpit
-    Babbar, Sudarshan Kumar Kenettinkara, and Praveen Chandrashekar, accepted
-    in Springer Journal of Scientific Computing,
-    \ <hlink|https://link.springer.com/article/10.1007/s10915-024-02482-9|https://link.springer.com/article/10.1007/s10915-024-02482-9><new-line><timeline|2024><with|font-shape|italic|Generalized
-    framework for admissibility preserving Lax-Wendroff Flux Reconstruction
-    for hyperbolic conservation laws with source terms>, Arpit Babbar,
-    Praveen Chandrashekar, ICOSAHOM2023, <hlink|https://arxiv.org/abs/2402.01442|https://arxiv.org/abs/2402.01442><new-line><timeline|2024><with|font-shape|italic|Lax-Wendroff
-    Flux Reconstruction for advection-diffusion equations>, Arpit Babbar,
-    Praveen Chandrashekar, ICOSAHOM2023, <hlink|https://arxiv.org/abs/2402.12669|https://arxiv.org/abs/2402.12669><new-line><timeline|2024><with|font-shape|italic|Multiderivative
-    Runge-Kutta (MDRK) Flux Reconstruction schemes for hyperbolic
-    conservation laws>, Arpit Babbar, Praveen Chandrashekar, Communications
-    on Applied Mathematics and Computation,
-    <hlink|https://doi.org/10.1007/s42967-024-00463-1|https://doi.org/10.1007/s42967-024-00463-1><new-line><timeline|2024><with|font-shape|italic|Lax-Wendroff
-    Flux Reconstruction on adaptive curvilinear meshes with error based time
-    stepping for hyperbolic conservation laws>, Arpit Babbar, Praveen
-    Chandrashekar, Journal of Computational Physics,
-    <hlink|https://doi.org/10.1016/j.jcp.2024.113622|https://doi.org/10.1016/j.jcp.2024.113622><new-line><timeline|2025><with|font-shape|italic|Bound
-    preserving Lax-Wendroff flux reconstruction method for special
-    relativistic hydrodynamics>, Sujoy Basak, Arpit Babbar, Harish Kumar and
-    Praveen Chandrashekar, <hlink|https://doi.org/10.1016/j.jcp.2025.113815|https://doi.org/10.1016/j.jcp.2025.113815><new-line><timeline|2025><with|font-shape|italic|Constraints
-    Preserving Lax-Wendroff Flux Reconstruction for Relativistic
-    Hydrodynamics with General Equations of State>, Sujoy Basak, Arpit
-    Babbar, Harish Kumar and Praveen Chandrashekar, Journal of Scientific
-    Computing, <hlink|https://doi.org/10.1007/s10915-025-03092-9|https://doi.org/10.1007/s10915-025-03092-9><new-line><timeline|2025><with|font-shape|italic|Compact
-    Runge-Kutta Flux Reconstruction for Hyperbolic Conservation Laws with
-    admissibility preservation>, Arpit Babbar and Qifan Chen, Journal of
-    Scientific Computing, <hlink|https://doi.org/10.1007/s10915-025-03118-2|https://doi.org/10.1007/s10915-025-03118-2><new-line>
-  </vgroup>
+  <timeline|2022><with|font-shape|italic|Lax-wendroff flux reconstruction
+  method for hyperbolic conservation laws>, Arpit Babbar, Sudarshan Kumar
+  Kenettinkara, and Praveen Chandrashekar, \ Journal of Computational Physics
+  (JCP) 467 (2022) <hlink|https://doi.org/10.1016/j.jcp.2022.111423|https://doi.org/10.1016/j.jcp.2022.111423><new-line><timeline|2023><with|font-shape|italic|Admissibility
+  preserving subcell limiter for Lax-Wendroff flux reconstruction>, Arpit
+  Babbar, Sudarshan Kumar Kenettinkara, and Praveen Chandrashekar, accepted
+  in Springer Journal of Scientific Computing,
+  \ <hlink|https://link.springer.com/article/10.1007/s10915-024-02482-9|https://link.springer.com/article/10.1007/s10915-024-02482-9><new-line><timeline|2024><with|font-shape|italic|Generalized
+  framework for admissibility preserving Lax-Wendroff Flux Reconstruction for
+  hyperbolic conservation laws with source terms>, Arpit Babbar, Praveen
+  Chandrashekar, ICOSAHOM2023, <hlink|https://arxiv.org/abs/2402.01442|https://arxiv.org/abs/2402.01442><new-line><timeline|2024><with|font-shape|italic|Lax-Wendroff
+  Flux Reconstruction for advection-diffusion equations>, Arpit Babbar,
+  Praveen Chandrashekar, ICOSAHOM2023, <hlink|https://arxiv.org/abs/2402.12669|https://arxiv.org/abs/2402.12669><new-line><timeline|2024><with|font-shape|italic|Multiderivative
+  Runge-Kutta (MDRK) Flux Reconstruction schemes for hyperbolic conservation
+  laws>, Arpit Babbar, Praveen Chandrashekar, Communications on Applied
+  Mathematics and Computation, <hlink|https://doi.org/10.1007/s42967-024-00463-1|https://doi.org/10.1007/s42967-024-00463-1><new-line><timeline|2024><with|font-shape|italic|Lax-Wendroff
+  Flux Reconstruction on adaptive curvilinear meshes with error based time
+  stepping for hyperbolic conservation laws>, Arpit Babbar, Praveen
+  Chandrashekar, Journal of Computational Physics,
+  <hlink|https://doi.org/10.1016/j.jcp.2024.113622|https://doi.org/10.1016/j.jcp.2024.113622><new-line><timeline|2025><with|font-shape|italic|Bound
+  preserving Lax-Wendroff flux reconstruction method for special relativistic
+  hydrodynamics>, Sujoy Basak, Arpit Babbar, Harish Kumar and Praveen
+  Chandrashekar, <hlink|https://doi.org/10.1016/j.jcp.2025.113815|https://doi.org/10.1016/j.jcp.2025.113815><new-line><timeline|2025><with|font-shape|italic|Constraints
+  Preserving Lax-Wendroff Flux Reconstruction for Relativistic Hydrodynamics
+  with General Equations of State>, Sujoy Basak, Arpit Babbar, Harish Kumar
+  and Praveen Chandrashekar, Journal of Scientific Computing,
+  <hlink|https://doi.org/10.1007/s10915-025-03092-9|https://doi.org/10.1007/s10915-025-03092-9><new-line><timeline|2025><with|font-shape|italic|Compact
+  Runge-Kutta Flux Reconstruction for Hyperbolic Conservation Laws with
+  admissibility preservation>, Arpit Babbar and Qifan Chen, Journal of
+  Scientific Computing, <hlink|https://doi.org/10.1007/s10915-025-03118-2|https://doi.org/10.1007/s10915-025-03118-2><new-line><timeline|2026><with|font-shape|italic|Compact
+  Runge-Kutta flux reconstruction for non-conservative hyperbolic equations>,
+  Arpit Babbar and Hendrik Ranocha, Journal of Computational Physics,
+  <hlink|https://doi.org/10.1016/j.jcp.2026.115060|https://doi.org/10.1016/j.jcp.2026.115060>
+
+  <timeline|2026><with|font-shape|italic|Automatic differentiation for
+  performing the Cauchy-Kovalevskaya procedure in Lax-Wendroff type
+  discretizations>, Arpit Babbar, Valentin Churavy, Michael
+  Schlottke-Lakemper, Hendrik Ranocha, Journal of Computational Physics,
+  <hlink|https://doi.org/10.1016/j.jcp.2026.115101|https://doi.org/10.1016/j.jcp.2026.115101>
+
+  <timeline|2026><with|font-shape|italic|Admissible Lax-Wendroff Flux
+  Reconstruction method with Automatic Differentiation on Adaptive Curved
+  Meshes for Relativistic Hydrodynamics>, Sujoy Basak, Arpit Babbar, Harish
+  Kumar and Praveen Chandrashekar, Journal of Computational Physics
+  <hlink|https://doi.org/10.1016/j.jcp.2026.115607|https://doi.org/10.1016/j.jcp.2026.115607>
 
   <\vgroup>
     <\cv-section>
@@ -180,11 +199,16 @@
     </cv-section>
 
     <timeline|\<bullet\>><with|font-shape|italic|Compact Runge-Kutta flux
-    reconstruction for non-conservative hyperbolic equations>, Arpit Babbar
-    and Hendrik Ranocha, <hlink|https://arxiv.org/abs/2512.08611|https://arxiv.org/abs/2512.08611><new-line><timeline|\<bullet\>><with|font-shape|italic|Automatic
-    differentiation for Lax-Wendroff-type discretizations>, Arpit Babbar,
-    Valentin Churavy, Michael Schlottke-Lakemper, Hendrik Ranocha,
-    <hlink|https://arxiv.org/abs/2506.11719|https://arxiv.org/abs/2506.11719><new-line><timeline|\<bullet\>><with|font-shape|italic|Equivalence
+    reconstruction methods with entropy- and/or kinetic energy-preserving
+    fluxes>, Arpit Babbar, Qifan Chen, Hendrik Ranocha,
+    <hlink|https://arxiv.org/abs/2604.02125|https://arxiv.org/abs/2604.02125><new-line><timeline|\<bullet\>><with|font-shape|italic|Jin-Xin
+    relaxation as a shock-capturing method for high-order DG/FR schemes>,
+    Marco Artiano, Arpit Babbar, Michael Schlottke-Lakemper, Gregor Gassner,
+    Hendrik Ranocha, <hlink|https://arxiv.org/abs/2603.16290|https://arxiv.org/abs/2603.16290><new-line><timeline|\<bullet\>><with|font-shape|italic|PinCFlow.jl:
+    An idealized-atmospheric-flow solver coupled to the 3D transient
+    gravity-wave model MS-GWaM3>, F. Jochum, I. Knop , S. Klewinghaus, J.
+    Rothermel, M. Artiano , A. Babbar, H. Ranocha, S. Dolaptchiev, U.
+    Achatz<new-line><timeline|\<bullet\>><with|font-shape|italic|Equivalence
     of ADER and Lax-Wendroff in DG / FR framework for linear problems>, Arpit
     Babbar, Praveen Chandrashekar, <hlink|https://arxiv.org/abs/2402.18937|https://arxiv.org/abs/2402.18937>
   </vgroup>
